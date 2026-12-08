@@ -1,7 +1,8 @@
 name: Dependabot auto-merge
 
 # Minor and patch updates merge on their own once the required checks pass. Majors wait for a person.
-on: pull_request_target
+# pull_request, not pull_request_target: GitHub blocks that in public repositories, and no PR code runs here.
+on: pull_request
 
 permissions:
   contents: read
