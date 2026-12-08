@@ -6,6 +6,8 @@ Releases before 3.1.0 are described in the [GitHub releases](https://github.com/
 
 ## [Unreleased]
 
+## [3.3.0] - 2026-12-08
+
 ### Added
 
 - Support for PHP 8.6 on Laravel 13. Laravel 12 is not tested on PHP 8.6: the test tools need Symfony 8 there, which
@@ -67,6 +69,7 @@ Releases before 3.1.0 are described in the [GitHub releases](https://github.com/
   supports Laravel 13.
 - Installing the package no longer downloads its tests, CI configuration and other development files.
 
-[Unreleased]: https://github.com/ClassAtlas/laravel-usms/compare/v3.2.0...HEAD
+[Unreleased]: https://github.com/ClassAtlas/laravel-usms/compare/v3.3.0...HEAD
+[3.3.0]: https://github.com/ClassAtlas/laravel-usms/compare/v3.2.0...v3.3.0
 [3.2.0]: https://github.com/ClassAtlas/laravel-usms/compare/v3.1.0...v3.2.0
 [3.1.0]: https://github.com/ClassAtlas/laravel-usms/compare/v3.0.1...v3.1.0
