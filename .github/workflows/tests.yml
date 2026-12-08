@@ -20,7 +20,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        php: [ '8.3', '8.4', '8.5' ]
+        php: [ '8.3', '8.4', '8.5', '8.6' ]
         laravel: [ '12', '13' ]
         dependencies: [ lowest, latest ]
         include:
@@ -28,6 +28,10 @@ jobs:
             testbench: '10.*'
           - laravel: '13'
             testbench: '11.*'
+        # Pest runs on PHP 8.6 from Pest 5 only, which needs Symfony 8; Laravel 12 stays on Symfony 7.
+        exclude:
+          - php: '8.6'
+            laravel: '12'
 
     steps:
       - name: Checkout
@@ -53,9 +57,9 @@ jobs:
       - name: Tests
         run: vendor/bin/pest --ci
 
-  # The next PHP, ahead of its release. It never blocks a merge: it only shows what to fix before PHP 8.6 is supported.
+  # The next PHP, ahead of its release. It never blocks a merge: it only shows what to fix before PHP 8.7 is supported.
   canary:
-    name: PHP 8.6 canary · Laravel 13 · latest
+    name: PHP 8.7 canary · Laravel 13 · latest
     runs-on: ubuntu-latest
     continue-on-error: true
 
@@ -68,7 +72,7 @@ jobs:
       - name: Setup PHP
         uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
         with:
-          php-version: '8.6'
+          php-version: '8.7'
           tools: composer:v2
           coverage: none
 

@@ -6,6 +6,11 @@ Releases before 3.1.0 are described in the [GitHub releases](https://github.com/
 
 ## [Unreleased]
 
+### Added
+
+- Support for PHP 8.6 on Laravel 13. Laravel 12 is not tested on PHP 8.6: the test tools need Symfony 8 there, which
+  Laravel 12 does not accept.
+
 ## [3.2.0] - 2026-11-13
 
 ### Added
