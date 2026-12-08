@@ -16,9 +16,10 @@ brand names and callbacks. Built on [Saloon](https://docs.saloon.dev) and
 
 ## Supported versions
 
-| Package | Laravel | PHP           |
-|---------|---------|---------------|
-| 3.x     | 12, 13  | 8.3, 8.4, 8.5 |
+| Package | Laravel | PHP                |
+|---------|---------|--------------------|
+| 3.x     | 12      | 8.3, 8.4, 8.5      |
+| 3.x     | 13      | 8.3, 8.4, 8.5, 8.6 |
 
 Every combination is tested in CI, with both the lowest and the latest allowed dependencies. A Laravel or PHP version
 is supported for as long as it receives security fixes; [SUPPORT.md](SUPPORT.md) says when versions are added and
